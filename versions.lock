@@ -7,7 +7,7 @@
 # build:       incrementing counter, resets to 1 on new tvh_version
 
 tvh_sha=fe9eaa91609c10a56acb1c834af14d8088373527
-sl_dashdrm_sha=8d8f7cc057c58cc3f53bfcc94843354d2da9a10d
+sl_dashdrm_sha=79240236afecd8c11104895a73e41822e7ef579a
 sl_hlsdrm_sha=6eb2846359828ce7b7c6fb6992bafbc5181e25a0
 tvh_version=4.3-3113~gfe9eaa916
-build=1
+build=2

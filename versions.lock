@@ -6,8 +6,8 @@
 # tvh_version: upstream version string from git describe (used for image tags)
 # build:       incrementing counter, resets to 1 on new tvh_version
 
-tvh_sha=90283ab8c39f94a12158361c22e730b7155b809c
+tvh_sha=bac071992c1f600adfbb8acaea1be06d5c8de6db
 sl_dashdrm_sha=79240236afecd8c11104895a73e41822e7ef579a
 sl_hlsdrm_sha=6eb2846359828ce7b7c6fb6992bafbc5181e25a0
-tvh_version=4.3-3114~g90283ab8c
+tvh_version=4.3-3115~gbac071992
 build=1
